@@ -1,0 +1,296 @@
+Banquet Management Web Application – Requirements
+Objective
+
+To develop a web-based banquet management application that helps manage leads, bookings, halls, menus, payments, and administrative configurations, with calendar-based visibility and printable documents.
+
+1. User Module
+1.1 Lead Management
+
+Users should be able to:
+
+Add / Edit Leads
+
+Capture the following lead details:
+
+Customer Name
+
+Phone Number
+
+Email ID
+
+Address
+
+Lead Source (Online / Reference / Walk-in / Event)
+
+Event Date
+
+Interested Package:
+
+Silver Veg
+
+Gold Veg
+
+Silver Non-Veg
+
+Gold Non-Veg
+
+Preferred Banquet Hall:
+
+Hall 1, Hall 2, Hall 3, or custom hall name
+
+Lead Status Management
+
+Status options: Hot / Warm / Cold
+
+Discussion Notes
+
+Comments/remarks field to capture discussions, negotiations, and follow-ups
+
+Lead Follow-Up (Recommended Addition)
+
+Next follow-up date
+
+Reminder/notification for pending follow-ups
+
+1.2 Booking Management
+
+Users should be able to:
+
+Convert Lead to Booking
+
+Auto-fetch all lead details into the booking form
+
+Booking Details
+
+Event Date & Time
+
+Confirmed Banquet Hall (with option to change)
+
+Final Package Type
+
+Rate per Plate (e.g., ₹750)
+
+Total Estimated Amount
+
+Advance / Initial Payment
+
+Amount paid at the time of booking
+
+Payment mode:
+
+Cash
+
+Credit/Debit Card
+
+UPI
+
+Received by (Person Name / Counter)
+
+Receipt Management
+
+Generate and print booking receipt
+
+Booking Status
+
+Tentative / Confirmed / Cancelled / Completed
+
+1.3 Calendar & Date-Based Views
+
+Calendar View
+
+Monthly / Weekly / Daily views
+
+Icons or dots on dates indicating:
+
+Number of Leads
+
+Number of Confirmed Bookings
+
+Numeric badge (e.g., 1, 5, 10) showing count per date
+
+Quick Navigation
+
+Click on a date to see:
+
+All leads for that date
+
+All bookings for that date
+
+Navigate directly from calendar to booking or lead details
+
+1.4 Food Menu Management (Per Booking)
+
+Users should be able to:
+
+Select and customize food menus per booking:
+
+Welcome Drinks
+
+Starters
+
+Soups
+
+Salads
+
+Veg Main Course
+
+Non-Veg Main Course
+
+Veg Curries
+
+Non-Veg Curries
+
+Desserts
+
+Accompaniments (Raita, Papad, Pickle, etc.)
+
+Menu Printing
+
+Print food menu
+
+Print food labels for buffet counters
+
+Menu Version Control (Recommended)
+
+Lock menu after final approval
+
+Track changes with date and user name
+
+1.5 Payment Tracking
+
+Add multiple payments against a single booking
+
+Track:
+
+Payment date
+
+Amount
+
+Mode (Cash / Card / UPI / Bank / Person)
+
+Remarks
+
+Auto-calculate:
+
+Total amount
+
+Amount received
+
+Pending balance
+
+Payment history view per booking
+
+Print payment receipt
+
+2. Admin Module
+2.1 Banquet Hall Management
+
+Admin should be able to:
+
+Add, edit, or deactivate banquet halls
+
+Define hall capacity
+
+Prevent double-booking of the same hall on the same date/time
+
+2.2 Food Menu Master
+
+Admin should be able to:
+
+Create menu categories such as:
+
+Welcome Drinks
+
+Starters
+
+Soups
+
+Veg Items
+
+Non-Veg Items
+
+Desserts
+
+Add, edit, or remove menu items under each category
+
+Enable/disable items seasonally
+
+2.3 Payment Configuration
+
+Admin should be able to:
+
+Configure payment modes:
+
+Cash
+
+Debit Card
+
+Credit Card
+
+UPI
+
+Bank Transfer
+
+Add person names or counters for payment collection
+
+Ensure payment options reflect during booking/payment entry
+
+2.4 User & Role Management (Recommended Addition)
+
+Create users with roles:
+
+Admin
+
+Sales Executive
+
+Manager
+
+Role-based access control:
+
+Admin: Full access
+
+Sales: Leads & bookings only
+
+Manager: Reports & approvals
+
+3. Reports & Dashboard (Recommended)
+
+Daily / Monthly Reports:
+
+Leads vs Bookings
+
+Revenue Summary
+
+Pending Payments
+
+Filters by:
+
+Date range
+
+Hall
+
+Package type
+
+Export reports to PDF / Excel
+
+4. Notifications & Alerts (Recommended)
+
+Booking confirmation alerts
+
+Payment due reminders
+
+Event-day reminders
+
+Follow-up reminders for leads
+
+5. General System Features
+
+Responsive web application (Desktop, Tablet, Mobile)
+
+Search & filter across leads and bookings
+
+Audit log for important changes
+
+Data backup & security
+
+Print-friendly layouts for receipts and menus
